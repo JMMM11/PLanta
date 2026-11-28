@@ -1,0 +1,65 @@
+- main [ref=e3]:
+  - navigation [ref=e4]:
+    - link "easylog home" [ref=e5]:
+      - /url: "#"
+      - img "easylog" [ref=e6]
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Main" [ref=e9]:
+          - /url: "#"
+      - listitem [ref=e10]:
+        - link "Platform" [ref=e11]:
+          - /url: "#"
+      - listitem [ref=e12]:
+        - link "Use" [ref=e13]:
+          - /url: "#"
+      - listitem [ref=e14]:
+        - link "Cases" [ref=e15]:
+          - /url: "#"
+      - listitem [ref=e16]:
+        - link "Integrations" [ref=e17]:
+          - /url: "#"
+      - listitem [ref=e18]:
+        - link "Journal" [ref=e19]:
+          - /url: "#"
+      - listitem [ref=e20]:
+        - link "Contact" [ref=e21]:
+          - /url: "#"
+    - button "menu" [ref=e22]
+  - generic [ref=e23]:
+    - heading "Every layer tells a story." [level=1] [ref=e24]:
+      - generic [aria-hidden] [ref=e25]:
+        - generic [ref=e26]: E
+        - generic [ref=e27]: v
+        - generic [ref=e28]: e
+        - generic [ref=e29]: r
+        - generic [ref=e30]: "y"
+        - generic [ref=e32]: l
+        - generic [ref=e33]: a
+        - generic [ref=e34]: "y"
+        - generic [ref=e35]: e
+        - generic [ref=e36]: r
+      - generic [aria-hidden] [ref=e37]:
+        - generic [ref=e38]: t
+        - generic [ref=e39]: e
+        - generic [ref=e40]: l
+        - generic [ref=e41]: l
+        - generic [ref=e42]: s
+        - generic [ref=e44]: a
+        - generic [ref=e46]: s
+        - generic [ref=e47]: t
+        - generic [ref=e48]: o
+        - generic [ref=e49]: r
+        - generic [ref=e50]: "y"
+        - generic [ref=e51]: .
+    - paragraph [ref=e52]: Turn forgotten records, scattered logs, and silent activity into something readable.
+  - generic [ref=e53]:
+    - paragraph [ref=e54]: EASYLOG transforms historical data into structured decisions — without losing the story behind it.
+    - link "Start uncovering" [ref=e55]:
+      - /url: "#"
+  - generic [ref=e56]:
+    - generic [ref=e57]:
+      - generic [aria-hidden] [ref=e58]: ↓
+      - text: Scroll down for more
+    - generic [ref=e59]: 20–26
+  - paragraph [aria-hidden] [ref=e60]: 00%

@@ -1,0 +1,127 @@
+:root {
+  /* 1 design px. Desktop is designed at 1440 x 900, mobile at 415 x 900. */
+  --u: min(100vw / 1440, 100svh / 760);
+
+  /* Colors */
+  --sky-0: #c8e6ff;
+  --sky-1: #a3cae6;
+  --sky-2: #7eadcd;
+  --sky-3: #5799cf;
+  --sky-4: #3085d2;
+  --white: #ffffff;
+  --lime: #d0f24b;
+  --ink: #17242b;
+  --black: #000000;
+  --glass-fill: rgba(255, 255, 255, 0.06);
+  --glass-fill-strong: rgba(255, 255, 255, 0.15);
+  --glass-edge: rgba(255, 255, 255, 0.75);
+  --glass-edge-soft: rgba(255, 255, 255, 0.12);
+  --cursor-fill: rgba(255, 255, 255, 0.5);
+
+  --bg-gradient: radial-gradient(
+    ellipse 100% 100% at 50% 100%,
+    var(--sky-0) 0%,
+    var(--sky-1) 27.5%,
+    var(--sky-2) 55%,
+    var(--sky-3) 77.5%,
+    var(--sky-4) 100%
+  );
+
+  /* Type */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --display-serif-size: calc(184 * var(--u));
+  --display-sans-size: calc(170 * var(--u));
+  --display-tracking: -0.06em;
+  --body-size: calc(20 * var(--u));
+  --body-leading: calc(22 * var(--u));
+  --body-tracking: -0.02em;
+  --small-size: calc(18 * var(--u));
+  --small-tracking: -0.03em;
+  --nav-size: calc(14 * var(--u));
+  --nav-tracking: -0.02em;
+  --button-size: calc(18 * var(--u));
+  --button-tracking: -0.04em;
+
+  /* Spacing and shape */
+  --edge: calc(28 * var(--u));
+  --gap-headline: calc(8 * var(--u));
+  --gap-block: calc(28 * var(--u));
+  --pill-radius: 99px;
+
+  --nav-top: var(--edge);
+  --nav-height: calc(50 * var(--u));
+  --nav-pad: calc(28 * var(--u));
+  --nav-gap: calc(31 * var(--u));
+  --menu-height: calc(50 * var(--u));
+  --menu-pad: calc(24 * var(--u));
+  --menu-fill: var(--glass-fill);
+  --logo-width: calc(89.65 * var(--u));
+  --logo-height: calc(30 * var(--u));
+
+  --headline-top: calc(114.5 * var(--u));
+  --lead-top: calc(162 * var(--u));
+  --lead-right: calc(34 * var(--u));
+  --lead-width: calc(319 * var(--u));
+  --mobile-top: calc(126.7 * var(--u));
+
+  --action-width: calc(325 * var(--u));
+  --action-bottom: calc(89 * var(--u));
+  --cta-width: calc(207 * var(--u));
+  --cta-height: calc(61 * var(--u));
+
+  --circle-size: calc(33 * var(--u));
+  --arrow-size: calc(18 * var(--u));
+  --bar-gap: calc(12 * var(--u));
+
+  --counter-right: calc(40 * var(--u));
+  --counter-bottom: calc(38 * var(--u));
+
+  --cursor-size: calc(40 * var(--u));
+
+  /* Log geometry */
+  --log-width: calc(1482 * var(--u));
+  --log-min-width: 102.92vw;
+  --log-offset: calc(92.5 * var(--u));
+  --clip-width: calc(826 * var(--u));
+  --clip-min-width: 110vw;
+  --clip-offset: calc(31.5 * var(--u));
+  --clip-image-top: -22.9%;
+
+  /* Interaction */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --hover-duration: 200ms;
+  --cursor-fade: 200ms;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --u: min(100vw / 415, 100svh / 760);
+
+    --bg-gradient: radial-gradient(
+      ellipse 263% 100% at 50% 100%,
+      var(--sky-0) 0%,
+      var(--sky-1) 15.9%,
+      var(--sky-2) 31.8%,
+      var(--sky-3) 58.4%,
+      var(--sky-4) 85%
+    );
+
+    --display-serif-size: calc(79.3 * var(--u));
+    --display-sans-size: calc(73.2 * var(--u));
+    --body-size: calc(16 * var(--u));
+    --body-leading: calc(20 * var(--u));
+    --small-size: calc(16 * var(--u));
+    --nav-size: calc(16 * var(--u));
+
+    --edge: calc(20 * var(--u));
+    --nav-top: calc(47 * var(--u));
+    --menu-height: calc(43 * var(--u));
+    --menu-pad: calc(20 * var(--u));
+    --menu-fill: var(--glass-fill-strong);
+
+    --action-bottom: calc(98 * var(--u));
+    --counter-right: calc(20 * var(--u));
+    --counter-bottom: calc(24 * var(--u));
+  }
+}
